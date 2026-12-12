@@ -1,0 +1,34 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Test A - WLAN": {
+            "qr_mode": "wlan",
+            "wifi_ssid": "Gast-WLAN",
+            "wifi_password": "Willkommen123",
+            "wifi_security": "WPA",
+            "error_correction": "L",
+            "label": "WLAN",
+            "logo": "wlan",
+            "logo_position": "karte",
+            "base_text": "Gäste-WLAN"
+        },
+        "Test B - Bewerte mich": {
+            "qr_mode": "link",
+            "link": "https://makerworld.com/de/@DEIN-PROFIL",
+            "error_correction": "L",
+            "label": "Bewerte mich!",
+            "logo": "stern",
+            "logo_position": "karte",
+            "base_text": ""
+        },
+        "Test C - Free WiFi": {
+            "qr_mode": "link",
+            "link": "https://youtu.be/dQw4w9WgXcQ",
+            "error_correction": "L",
+            "label": "Free WiFi",
+            "logo": "wlan",
+            "logo_position": "karte",
+            "base_text": ""
+        }
+    }
+}

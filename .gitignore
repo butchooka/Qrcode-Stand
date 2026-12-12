@@ -1,0 +1,21 @@
+# MakerWorld-Veröffentlichung (generiert / lokal)
+makerworld/
+
+# Lokale Exporte und persönliche Daten (echte WLAN-Zugangsdaten, eigene Links)
+export/
+*.local.json
+*.local.scad
+*.local.bat
+secrets*
+
+# OpenSCAD / Slicer
+*.scad~
+*.bak
+*.stl
+*.gcode
+*.bgcode
+
+# Betriebssystem
+Thumbs.db
+desktop.ini
+.DS_Store
